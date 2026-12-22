@@ -1,0 +1,37 @@
+{
+  "id": "/toolhub/",
+  "name": "Tool Hub",
+  "short_name": "Tool Hub",
+  "description": "Tool Hub by Marvel Corp - every tool, every location. Keep your tool inventory, storage spots, project kits, service dates, lending, warranties and wish list in one place. Everything stays on your phone. Values are your own entries.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f4f5",
+  "theme_color": "#222329",
+  "categories": [
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

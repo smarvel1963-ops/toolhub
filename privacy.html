@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- SAVE AS: privacy.html · LOCATION: C:/MarvelApps/toolhub/privacy.html
+     Tool Hub privacy policy (2026-12-21). Same structure as the other Hubs'. Plain words; only claims the code actually backs
+     (shared Hub engine in the Day Hub repo, DH_MODE "tool" + tool.js). Update the date whenever a data flow changes. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tool Hub Privacy</title>
+  <link rel="icon" type="image/png" href="icon-192.png">
+  <style>
+    :root { --bg: #f4f4f5; --fg: #222329; --dim: #5f636b; --accent: #B1112B; --line: rgba(0,0,0,.12); }
+    @media (prefers-color-scheme: dark) { :root { --bg: #17181c; --fg: #eeeff2; --dim: #b7bac2; --accent: #ff8da0; --line: rgba(255,255,255,.14); } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 28px 16px 60px; }
+    h1 { font-size: 28px; margin: 0 0 4px; } h2 { font-size: 19px; margin: 28px 0 6px; }
+    .dim { color: var(--dim); font-size: 17px; } a { color: var(--accent); }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 18px; } td, th { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+    th { font-size: 17px; color: var(--dim); font-weight: 600; }
+  </style>
+</head>
+<body><main>
+  <h1>Tool Hub privacy policy</h1>
+  <p class="dim">Tool Hub is an app by Marvel Corp, part of the Hub family of apps. Last updated December 21, 2026.</p>
+
+  <h2>The short version</h2>
+  <p>What you put in Tool Hub stays on your phone. There are no Tool Hub accounts, no ad trackers and no analytics in the app. Your tools, storage locations, project kits, service dates, loans, warranties, receipts, manuals, wish list and crew names are kept only on your phone. They are never in the backup, never on a server of ours and never sold. One optional AI feature sends a little to an AI service to answer you, only when you use it, and it is listed below.</p>
+
+  <h2>What stays on your phone</h2>
+  <p>Every record you add, and every photo, receipt and manual you add, is kept in a private store inside the app on your phone (IndexedDB). We cannot see them. They are not in the Google Drive backup the other Hub apps can use, and not in the Google Sheet.</p>
+  <p><b>Values are yours.</b> The values in Tool Hub are the numbers you type in. Tool Hub never looks up prices and never makes one up. Locations are the places you record, not GPS.</p>
+  <p><b>Nothing is sent by the app.</b> Borrowed &amp; Loaned is your own record of who has what. When you tap Remind, a text or an email opens on your phone, already written, and you decide whether to send it. Business Mode keeps names for your own check-out records; it does not invite anyone or give anyone access.</p>
+  <p><b>Scanning a label</b> reads a barcode from your photo on the phone itself, when your phone can. The photo is not sent anywhere.</p>
+  <p><b>Your copy:</b> Settings → Your copy → <b>Save a copy</b> makes one file with your records (and your photos and papers when they fit). <b>Export CSV</b> saves your tool list as a spreadsheet file. Anyone who opens those files can read them, so keep them somewhere safe.</p>
+  <p><b>Deleting:</b> Settings → <b>Erase everything</b> deletes every Tool Hub record, photo and paper on the phone. It offers you a copy first.</p>
+
+  <h2>What leaves your phone, and why</h2>
+  <div class="wrap"><table>
+    <tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
+    <tr><td>Always (opening the app)</td><td>Normal web requests (your IP address, browser type)</td><td>GitHub Pages, which hosts the app, and Google Fonts, which supplies the lettering.</td></tr>
+    <tr><td>The download count (website version)</td><td>When you install the app from its website, one is added to its download count. The app's name is all we get, nothing about you or your phone. The website version also looks up that count about once a day, to show it beside the version number.</td><td>Our relay (a Google Apps Script run by Marvel Corp).</td></tr>
+    <tr><td>If you touch a microphone and talk</td><td>The sound of what you say</td><td>Your phone's own speech service (Google's on Android, Apple's on an iPhone), which turns it into words. The sound never comes to us.</td></tr>
+    <tr><td>If you ask the helper about a tool or a kit, with the AI helper on</td><td>Your question and ONE tool or kit you chose to send, shown to you first: its name, category, maker and model if you typed them, its condition and whether it is on loan (for a kit, its tools and whether each is ready). Your other tools, values, locations, people, loans, warranties, photos and papers are never sent. Your first name may be included.</td><td>Our relay (a Google Apps Script run by Marvel Corp), which passes it to Anthropic's Claude to get the answer (<a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>). The relay does not save your text.</td></tr>
+    <tr><td>If you connect Google Calendar</td><td>Tool Hub's service, loan and warranty dates are NOT sent to Google Calendar; they show only in the app's own calendar. The shared Hub tools (to-dos you add there) work as in the other Hubs.</td><td>Google, directly from your phone, only for those shared tools.</td></tr>
+    <tr><td>If you turn on backup</td><td>Your first name, the app's settings, and notes or to-dos you add in the shared Hub tools (Calendar, Notes). None of your Tool Hub records, photos or papers.</td><td>A hidden app folder in <b>your own</b> Google Drive.</td></tr>
+    <tr><td>If you send a reminder or share a file</td><td>What you chose to put in it</td><td>Whoever you send it to, with the app you pick on your phone. Tool Hub never sends it by itself.</td></tr>
+    <tr><td>If you have Hub AI Credits or unlock a purchase</td><td>The email you bought with and your phone's random id</td><td>Our relay, which checks the purchase with the store that sold it and keeps only scrambled (one-way) ids, never your email. We never see card details.</td></tr>
+    <tr><td>If you turn on reminders</td><td>Nothing. Reminders come from your phone itself.</td><td>No one</td></tr>
+  </table></div>
+
+  <h2>Warranties and safety</h2>
+  <p>Tool Hub keeps your own warranty dates, receipts and manuals. It never says what a warranty covers: check with the maker. Kit readiness and service records come from what you recorded; they are not a safety inspection.</p>
+
+  <h2>Pictures</h2>
+  <p>The pictures in Tool Hub are your own photos, or simple drawings that come with the app. The app shows no product photos or brand names of its own.</p>
+
+  <h2>Children</h2>
+  <p>Tool Hub is made for adults. It has no accounts and does not knowingly collect information from children under 13.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:smarvel1963@gmail.com">smarvel1963@gmail.com</a>.</p>
+</main></body>
+</html>
