@@ -2,8 +2,8 @@
 Save path: C:/MarvelApps/toolhub/README.md
 
 Live (once pushed): https://smarvel1963-ops.github.io/toolhub/ - a Marvel Corp Hub, built 12/21/2026 from Scott's ChatGPT design package (23 pages,
-19 screens + phone layouts: C:/MarvelApps/docs/new_apps/from_scott_2026-12-21/tool_hub/). His package was the go-ahead to build. The look is his
-"Forge Red"; that name never shows in the app or the store. The app is "Tool Hub".
+19 screens + phone layouts: C:/MarvelApps/docs/new_apps/from_scott_2026-12-21/tool_hub/). His package was the go-ahead to build. The look is his own
+design: a charcoal menu, red buttons and soft red cards. The app is "Tool Hub".
 
 This repo is Tool Hub's OWN shell: index.html, manifest.json, icons, sw.js and privacy.html. The app itself is the shared Hub engine in the Day Hub repo, run
 with window.DH_MODE = "tool" plus tool.js (records, rules, actions), toolpages.js (every page) and tooltiles.css (the look, loaded only here).
